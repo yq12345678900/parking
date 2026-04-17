@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+	<head>
+		<meta charset="utf-8" />
+	    <meta name="viewport" content="initial-scale=1.0,maximum-scale=1.0,minimum-scale=1.0,user-scalable=0,width=device-width" />
+	    <title>东台停车</title>
+		<link rel="stylesheet" type="text/css" href="css/h5pay.css" />
+	</head>
+	<body>
+		<article>
+			<center><p class="info">车辆已出场！请确认！</p></center>
+			<center><p class="info" th:text="|出场时间：${LastOutTime}|"></p></center>
+		</article>
+	</body>
+</html>

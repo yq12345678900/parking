@@ -1,0 +1,16 @@
+
+spring:
+  application:
+    name: record-service
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 192.168.137.143:8848
+  datasource:
+    url: jdbc:mysql://mysql:3306/parking?useSSL=false
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.jdbc.Driver
+
+server:
+  port: 8003

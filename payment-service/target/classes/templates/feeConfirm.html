@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+	<head>
+		<meta charset="utf-8" />
+	    <meta name="viewport" content="initial-scale=1.0,maximum-scale=1.0,minimum-scale=1.0,user-scalable=0,width=device-width" />
+		<link rel="stylesheet" type="text/css" href="css/h5pay.css" />
+		<script src="js/jquery-3.1.1.min.js" type="text/javascript" charset="utf-8"></script>
+	    <title>确认支付</title>
+	</head>
+	<body>
+		<input type="hidden" name="parklotId" id="parklotId" th:value="${parklotId}" />
+		<input type="hidden" name="parklotName" id="parklotName" th:value="${parklotName}" />
+		<input type="hidden" name="parkpotId" id="parkpotId" th:value="${parkpotId}" />
+		<input type="hidden" name="scanSource" id="scanSource" th:value="${scanSource}" />
+		<input type="hidden" name="carNumber" id="carNumber" th:value="${carNumber}" />
+		<input type="hidden" name="leaveTime" id="leaveTime" th:value="${leaveTime}" />		
+		<input type="hidden" name="startTime" id="startTime" th:value="${startTime}" />
+		<input type="hidden" name="payTimeOut" id="payTimeOut" th:value="${payTimeOut}" />
+		<input type="hidden" name="timeLength" id="timeLength" th:value="${timeLength}" />
+		<input type="hidden" name="feeAmount" id="feeAmount" th:value="${feeAmount}" />
+		<input type="hidden" name="disAmount" id="disAmount" th:value="${disAmount}" />
+		<input type="hidden" name="paidAmount" id="paidAmount" th:value="${paidAmount}" />
+		<input type="hidden" name="dueAmount" id="dueAmount" th:value="${dueAmount}" />
+		<input type="hidden" name="bizUuid" id="bizUuid" th:value="${bizUuid}" />
+		<input type="hidden" name="repeatToken" id="repeatToken" th:value="${repeatToken}" />
+		<article>
+			<p class="detail" th:text="|停车场：${parklotName}|"></p>
+			<p class="detail" th:text="|车牌号：${carNumber}|"></p>
+			<p class="detail" th:text="|入场时间：${startTime}|"></p>
+			<p class="detail" th:text="|出场时间：${leaveTime}|"></p>
+			<p class="detail" th:text="|停车时长：${timeLength}|"></p>
+			<p class="detail" th:text="|计费金额：${feeAmount}元|"></p>
+			<p class="detail" th:text="|优惠金额：${disAmount}元|"></p>
+			<p class="detail" th:text="|已付金额：${paidAmount}元|"></p>
+			<p class="detail" th:text="|应付金额：${dueAmount}元|"></p>
+		</article>
+		<div>
+			<center><p class="info" th:text="|请在${payTimeOut}分钟内完成支付，否则将关闭当前交易|"></p></center>
+			<button id="btnPay" class="addcar nobtn">立即付款</button>
+		</div>
+
+		<script src="js/feeConfirm.js" type="text/javascript" charset="utf-8"></script>
+	    <script type="text/javascript" th:inline="javascript">
+	    	/*<![CDATA[*/
+	    	init([[${ctx}]]);
+	    	/*]]>*/
+	    </script>
+	</body>
+</html>

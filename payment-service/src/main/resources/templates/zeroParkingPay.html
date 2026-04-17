@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+	<head>
+		<meta charset="utf-8" />
+	    <meta name="viewport" content="initial-scale=1.0,maximum-scale=1.0,minimum-scale=1.0,user-scalable=0,width=device-width" />
+		<script src="js/jquery-3.1.1.min.js" type="text/javascript" charset="utf-8"></script>
+		<link rel="stylesheet" type="text/css" href="css/h5pay.css" />
+	    <title>免费离场</title>
+	</head>
+	<body>
+		<article class="show clear">
+			<p class="detail" th:text="|停车场：${parklotName}|"></p>
+			<p class="detail" th:text="|车牌号：${carNumber}|"></p>
+			<p class="detail" th:text="|入场时间：${startTime}|"></p>
+			<p class="detail" th:text="|停车时长：${timeLength}|"></p>
+			<p class="detail" th:text="|离场时间：${leaveTime}|"></p>
+			<p class="detail" th:text="|计费金额：${feeAmount}元|"></p>
+			<p class="detail" th:text="|优惠金额：${disAmount}元|"></p>
+			<p class="detail">应付金额：<em class="text-blue" th:text="|${dueAmount}元|"></em></p>
+		</article>
+		<div>
+			<p class="detail">您此次需要支付0.00元</p>
+			<center><p class="warn">具体以出口收费屏显示金额为准！</p></center>
+		</div>
+	</body>
+</html>

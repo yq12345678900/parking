@@ -1,0 +1,48 @@
+2026-04-17 00:44:38.787  WARN 71056 --- [Thread-2] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+2026-04-17 00:44:38.787  WARN 71056 --- [Thread-11] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+2026-04-17 00:44:38.813  WARN 71056 --- [Thread-11] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+2026-04-17 00:44:38.816  WARN 71056 --- [Thread-2] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+2026-04-17 00:44:39.010  INFO 71056 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+2026-04-17 00:44:39.047  INFO 71056 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+2026-04-17 00:44:45.158  WARN 71056 --- [SpringApplicationShutdownHook] o.s.b.f.support.DisposableBeanAdapter    : Custom destroy method 'close' on bean with name 'nacosServiceRegistry' threw an exception: java.lang.NullPointerException: Cannot invoke "com.alibaba.nacos.api.naming.NamingService.shutDown()" because "this.namingService" is null
+2026-04-17 00:50:44.630  INFO 62152 --- [main] c.parking.paymentservice.Paymentservice  : Starting Paymentservice using Java 17.0.12 on LAPTOP-H5KEPFSV with PID 62152 (D:\安装包\parking-microservices\payment-service\target\classes started by 杨虔 in D:\安装包\parking-microservices)
+2026-04-17 00:50:44.634  INFO 62152 --- [main] c.parking.paymentservice.Paymentservice  : No active profile set, falling back to 1 default profile: "default"
+2026-04-17 00:50:46.044  INFO 62152 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-17 00:50:46.049  INFO 62152 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-17 00:50:46.087  INFO 62152 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+2026-04-17 00:50:46.477  INFO 62152 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=2a7bbc56-7f1e-3727-b5b4-8ac263e3ec0c
+2026-04-17 00:50:47.230  INFO 62152 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8004 (http)
+2026-04-17 00:50:47.232  INFO 62152 --- [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.2.34] using APR version [1.7.0].
+2026-04-17 00:50:47.232  INFO 62152 --- [main] o.a.catalina.core.AprLifecycleListener   : APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+2026-04-17 00:50:47.232  INFO 62152 --- [main] o.a.catalina.core.AprLifecycleListener   : APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+2026-04-17 00:50:47.240  INFO 62152 --- [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 1.1.1o  3 May 2022]
+2026-04-17 00:50:47.254  INFO 62152 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-17 00:50:47.254  INFO 62152 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2026-04-17 00:50:47.519  INFO 62152 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-17 00:50:47.520  INFO 62152 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2818 ms
+2026-04-17 00:50:48.983  INFO 62152 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'record-service' URL not provided. Will try picking an instance via load-balancing.
+2026-04-17 00:50:49.242  INFO 62152 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'payment-service' URL not provided. Will try picking an instance via load-balancing.
+2026-04-17 00:50:49.404  WARN 62152 --- [main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-04-17 00:50:49.406  INFO 62152 --- [main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-04-17 00:50:49.413  WARN 62152 --- [main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-04-17 00:50:49.413  INFO 62152 --- [main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-04-17 00:50:49.671  INFO 62152 --- [main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2026-04-17 00:50:51.273  WARN 62152 --- [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-04-17 00:50:51.685  INFO 62152 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8004 (http) with context path ''
+2026-04-17 00:50:51.707  INFO 62152 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP payment-service 10.40.250.39:8004 register finished
+2026-04-17 00:50:52.226  INFO 62152 --- [main] c.parking.paymentservice.Paymentservice  : Started Paymentservice in 8.786 seconds (JVM running for 12.296)
+2026-04-17 00:50:58.382  INFO 62152 --- [http-nio-8004-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-17 00:50:58.382  INFO 62152 --- [http-nio-8004-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-17 00:50:58.383  INFO 62152 --- [http-nio-8004-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-04-17 00:50:58.427  INFO 62152 --- [http-nio-8004-exec-2] c.p.p.service.impl.QRCodeServiceImpl     : [2026-04-17T00:50:58.426238]非微信/支付宝/龙支付/银联进行的扫码，扫描来源（mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/146.0.0.0 safari/537.36 edg/146.0.0.0）
+2026-04-17 00:51:00.303  INFO 62152 --- [http-nio-8004-exec-1] c.p.p.service.impl.QRCodeServiceImpl     : [2026-04-17T00:51:00.303950400]非微信/支付宝/龙支付/银联进行的扫码，扫描来源（mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/146.0.0.0 safari/537.36 edg/146.0.0.0）
+2026-04-17 00:51:00.985  INFO 62152 --- [http-nio-8004-exec-3] c.p.p.service.impl.QRCodeServiceImpl     : [2026-04-17T00:51:00.985982500]非微信/支付宝/龙支付/银联进行的扫码，扫描来源（mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/146.0.0.0 safari/537.36 edg/146.0.0.0）
+2026-04-17 00:51:01.471  INFO 62152 --- [http-nio-8004-exec-4] c.p.p.service.impl.QRCodeServiceImpl     : [2026-04-17T00:51:01.471634800]非微信/支付宝/龙支付/银联进行的扫码，扫描来源（mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/146.0.0.0 safari/537.36 edg/146.0.0.0）
+2026-04-17 00:51:01.914  INFO 62152 --- [http-nio-8004-exec-5] c.p.p.service.impl.QRCodeServiceImpl     : [2026-04-17T00:51:01.914908800]非微信/支付宝/龙支付/银联进行的扫码，扫描来源（mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/146.0.0.0 safari/537.36 edg/146.0.0.0）
+2026-04-17 01:01:24.086  WARN 62152 --- [Thread-2] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+2026-04-17 01:01:24.087  WARN 62152 --- [Thread-2] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+2026-04-17 01:01:24.088  WARN 62152 --- [Thread-11] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+2026-04-17 01:01:24.088  WARN 62152 --- [Thread-11] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+2026-04-17 01:01:24.147  INFO 62152 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+2026-04-17 01:01:24.152  INFO 62152 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+2026-04-17 01:01:33.180  WARN 62152 --- [SpringApplicationShutdownHook] o.s.b.f.support.DisposableBeanAdapter    : Custom destroy method 'close' on bean with name 'nacosServiceRegistry' threw an exception: java.lang.NullPointerException: Cannot invoke "com.alibaba.nacos.api.naming.NamingService.shutDown()" because "this.namingService" is null

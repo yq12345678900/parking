@@ -1,0 +1,36 @@
+﻿@charset "utf-8";
+/* CSS Document */
+
+/*初始化代码引用*/
+@import url('base.css');
+body{padding-bottom: 60px;}
+
+/*从这下面开始写css代码*/
+.show{background:#fff; border-bottom: 1px solid #ddd;box-sizing:border-box;margin-bottom: 10px;box-shadow: 0px 2px 5px #ccc;position: relative;padding:16px 10px 0px 20px;color: #8491ac;}
+.show .nav_btn{width: 44px;height: 44px;line-height: 52px;background: #0076ff;border-radius: 44px;position: relative;position: absolute;right: 10px;top: 26px;text-align: center;}
+.show .nav_btn em{width: 18px;height: 18px; display: inline-block;background:url(../img/icon.png) no-repeat -24px -1px;background-size:200px 200px;}
+
+.address{height: 28px;line-height: 28px;font-size: 16px;font-weight: bold;}
+.address em{width: 12px;height: 15px; display: inline-block;background:url(../img/icon.png) no-repeat -19px -38px;background-size:200px 200px;vertical-align: middle;margin-right: 10px;}
+
+.position{height: 28px;line-height: 28px;color: #8d99b2;font-size: 12px;}
+.miles{height: 28px;line-height: 28px;color: #cdcdcd;font-size: 12px;margin-bottom: 10px;}
+
+.detail{height: 36px;line-height: 36px;border-bottom: 1px solid #eee;color: #8491ac;font-size: 14px;margin: 0px 0px 0px 6px}
+.info{height: 36px;line-height: 36px;font-size: 14px;}
+.warn{height: 36px;line-height: 36px;font-style: normal;font-weight: bold;font-size: 14px;font-family: "宋体";color:#ff0000;}
+
+.max_min{height: 100px;font-size: 16px;color: #8491ac;background: #fff;box-shadow: 0px 2px 5px #ccc;margin: -6px 0px 10px 0px;}
+.max_min .price_type{height: 48px;line-height: 48px;background: #f7f7f7;padding: 0px 10px 0px 20px;}
+.max_min .tips{font-size: 12px;color: #d3d3d3;float: right;display: inline-block;}
+.max_min .free{margin-left: 20px;font-size: 14px;margin-top: 16px;}
+.max_min .max{margin-right:10px;font-size: 14px;margin-top: 16px;}
+
+.price{background:#fff; border-bottom: 1px solid #ddd;box-sizing:border-box;margin-bottom: 10px;box-shadow: 0px 2px 5px #ccc;position: relative;color: #8491ac;}
+.price .tag{height: 44px;line-height: 44px;font-size: 14px;font-weight: bold;border-bottom: 1px solid #eee;padding-left: 20px; }
+.price .parktime{border-bottom: 1px solid #eee;}
+.price .parktime .line{width: 90%;height: 1px;border-bottom: 1px solid #eee;box-sizing:border-box;margin-left: 10%}
+.price .item{height: 44px;line-height: 44px;padding-left: 20px;}
+
+.addcar{border-radius:4px; width:80%;height: 40px;margin:0 0 70px 10%; position:fixed;left:0;bottom:0; background: #0076ff;border:0;display:inline-block;color: #fff;font-size: 14px;}
+.nobtn{background: #0984ff;}
